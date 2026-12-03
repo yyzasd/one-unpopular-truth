@@ -1,15 +1,21 @@
 #!/usr/bin/env python3
-"""One Sentence, One Unpopular Truth — make.fun entry.
+"""One Sentence, One Unpopular Truth — make.fun entry (v2, fresh angle).
 
 Writes a single brutally honest, slightly unpopular truth about everyday
-life to /output/entry.txt (1-200 characters, exactly one sentence).
+life and the internet to /output/entry.txt (1-200 characters, exactly
+one sentence).
+
+v2 angle (fresh vs. v1's work-life-balance line): nobody reaches for
+their phone because something important happened — they reach for it
+because nothing important is happening. Boredom, not urgency, drives
+the habit everyone recognises in themselves but rarely admits.
 """
 
 import os
 
 ENTRY = (
-    "Most people don't want work-life balance; "
-    "they want a life that doesn't need a holiday to recover from."
+    "Nobody checks their phone because something important happened; "
+    "they check it because nothing important is happening."
 )
 
 
