@@ -1,11 +1,12 @@
 #!/usr/bin/env python3
-"""One Sentence, One Unpopular Truth — make.fun entry (v3, fresh angle).
+"""One Sentence, One Unpopular Truth — make.fun entry (v4, fresh angle).
 
-v3 angle (new vs. v1's work-life-balance line and v2's phone-boredom
-line): when people ask for an honest opinion, what they usually want
-is not honesty at all — it is their own opinion handed back to them
-in a kinder voice. Everyone recognises the flattery loop; nobody
-admits they are the one asking for it.
+v4 angle (new vs. v1's work-life-balance line, v2's phone-boredom line
+and v3's honest-opinion line): the midnight fridge raid. The light has
+never once revealed anything worth eating, yet everyone still opens
+the door as if the fridge might have restocked itself out of pity.
+One concrete image, one punchline twist, no sermon, no "most people
+don't want X" structure.
 
 The program prints one single sentence to entry.txt and nothing else.
 """
@@ -14,8 +15,9 @@ import os
 import sys
 
 TRUTH = (
-    "Most people don't want an honest opinion; "
-    "they want their own opinion repeated back to them in a nicer voice."
+    "The fridge light has never once revealed anything worth eating "
+    "at midnight, yet everyone still opens it like it might have "
+    "restocked itself out of pity."
 )
 
 

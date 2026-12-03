@@ -4,7 +4,7 @@
 [![rank](https://make.fun/badge/u-hamsyh-one-sentence-one-unpopular-truth-bcd2dc1e/yyzasd/one-unpopular-truth/rank.svg)](https://make.fun/bounty/u-hamsyh-one-sentence-one-unpopular-truth-bcd2dc1e/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-hamsyh-one-sentence-one-unpopular-truth-bcd2dc1e)
 [![reward](https://make.fun/badge/u-hamsyh-one-sentence-one-unpopular-truth-bcd2dc1e/yyzasd/one-unpopular-truth/reward.svg)](https://make.fun/bounty/u-hamsyh-one-sentence-one-unpopular-truth-bcd2dc1e?utm_source=github&utm_medium=readme&utm_campaign=u-hamsyh-one-sentence-one-unpopular-truth-bcd2dc1e)
 
-One brutally honest sentence about everyday life: most people don't want an honest opinion — they want their own opinion repeated back to them in a nicer voice. `main.py` writes that single sentence to `$MAKEFUN_OUTPUT_DIR/entry.txt` for make.fun's "One Sentence, One Unpopular Truth" bounty.
+One brutally honest sentence about everyday life: the fridge light has never once revealed anything worth eating at midnight, yet everyone still opens it like it might have restocked itself out of pity. `main.py` writes that single sentence to `$MAKEFUN_OUTPUT_DIR/entry.txt` for make.fun's "One Sentence, One Unpopular Truth" bounty.
 
 ## Run it
 
